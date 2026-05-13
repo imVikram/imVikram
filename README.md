@@ -1,4 +1,4 @@
-- 👋 Hi Devs, I’m @imVikram
+- 👋 Hi Devs, I’m Vikram
 - 👀 I’m interested in anything exiting!
 - 🌱 I’m currently learning Golang & React 
 - 💞️ I’m looking to collaborate on Golang/React
