@@ -1,7 +1,7 @@
 - 👋 Hi Devs, I’m Vikram
 - 👀 I’m interested in anything exiting!
-- 🌱 I’m currently learning Golang & React 
-- 💞️ I’m looking to collaborate on Golang/React
+- 🌱 I’m currently generative AI and RAG
+- 💞️ I’m looking to collaborate on generative AI and RAG
 - 📫 How to reach me vikramsingh03sep@gmail.com
 
 <!---
